@@ -1,4 +1,4 @@
-name: ShopCheck_CI
+name: ShopCheck CI
 
 on:
   push:
