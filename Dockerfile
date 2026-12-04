@@ -1,5 +1,5 @@
 # Image that runs the ShopCheck Cucumber tests
-FROM maven:3.9-eclipse-temurin-17
+FROM maven:3-eclipse-temurin-17
 
 WORKDIR /app
 
@@ -13,4 +13,3 @@ COPY src ./src
 
 # 3. Run the tests when the container starts.
 CMD ["mvn", "-B", "test", "-Dcucumber.filter.tags=not @ui"]
-
